@@ -1,0 +1,8 @@
+# Vendored copy (ADR-003 Phase 4): resolved standalone against the in-repo
+# engine fork and vendored voxel_scene. Ignored when consumed as a path
+# dependency of the root app, which carries its own overrides.
+dependency_overrides:
+  voxel_engine:
+    path: ../voxel_engine_cubic
+  voxel_scene:
+    path: ../voxel_scene

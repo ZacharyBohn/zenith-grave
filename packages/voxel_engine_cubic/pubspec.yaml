@@ -1,0 +1,28 @@
+name: voxel_engine
+description: >-
+  Fork of voxel_engine with cubic chunks support (16x16x16 cubes, unlimited Y-axis).
+  Based on voxel_engine 0.5.0-dev. See ADR-003 for implementation details.
+version: 0.5.1
+homepage: https://github.com/fluttely/voxel_game
+repository: https://github.com/fluttely/voxel_game/tree/main/packages/voxel_engine_cubic
+issue_tracker: https://github.com/fluttely/voxel_game/issues
+topics:
+  - voxel
+  - game-engine
+  - procedural-generation
+  - physics
+  - networking
+  - cubic-chunks
+
+environment:
+  sdk: ^3.13.0
+
+# No Flutter SDK dependency, on purpose: a Flutter import here fails to resolve,
+# and the whole engine stays runnable in `dart test` and on worker isolates.
+dependencies:
+  meta: ^1.15.0
+  vector_math: ^2.1.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

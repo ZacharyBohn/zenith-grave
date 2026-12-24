@@ -1,0 +1,9 @@
+# Local resolution (no pub workspace at this repo root): the example runs
+# against the in-repo engine fork and vendored voxel_game, not hosted ones.
+dependency_overrides:
+  voxel_engine:
+    path: ../../voxel_engine_cubic
+  voxel_game:
+    path: ../
+  voxel_scene:
+    path: ../../voxel_scene

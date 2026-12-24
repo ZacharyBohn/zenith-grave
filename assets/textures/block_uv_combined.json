@@ -1,0 +1,497 @@
+{
+  "grass": {
+    "u_min": 0.0625,
+    "v_min": 0.015625,
+    "u_max": 0.078125,
+    "v_max": 0.03125,
+    "tile_x": 4,
+    "tile_y": 1,
+    "texture": "grass_top"
+  },
+  "dirt": {
+    "u_min": 0.0,
+    "v_min": 0.015625,
+    "u_max": 0.015625,
+    "v_max": 0.03125,
+    "tile_x": 0,
+    "tile_y": 1,
+    "texture": "dirt"
+  },
+  "cobblestone": {
+    "u_min": 0.0625,
+    "v_min": 0.0,
+    "u_max": 0.078125,
+    "v_max": 0.015625,
+    "tile_x": 4,
+    "tile_y": 0,
+    "texture": "cobblestone"
+  },
+  "log": {
+    "u_min": 0.0625,
+    "v_min": 0.03125,
+    "u_max": 0.078125,
+    "v_max": 0.046875,
+    "tile_x": 4,
+    "tile_y": 2,
+    "texture": "log_oak"
+  },
+  "leaves": {
+    "u_min": 0.046875,
+    "v_min": 0.03125,
+    "u_max": 0.0625,
+    "v_max": 0.046875,
+    "tile_x": 3,
+    "tile_y": 2,
+    "texture": "leaves_oak_opaque"
+  },
+  "sand": {
+    "u_min": 0.0625,
+    "v_min": 0.046875,
+    "u_max": 0.078125,
+    "v_max": 0.0625,
+    "tile_x": 4,
+    "tile_y": 3,
+    "texture": "sand"
+  },
+  "gravel": {
+    "u_min": 0.078125,
+    "v_min": 0.015625,
+    "u_max": 0.09375,
+    "v_max": 0.03125,
+    "tile_x": 5,
+    "tile_y": 1,
+    "texture": "gravel"
+  },
+  "stone": {
+    "u_min": 0.015625,
+    "v_min": 0.0625,
+    "u_max": 0.03125,
+    "v_max": 0.078125,
+    "tile_x": 1,
+    "tile_y": 4,
+    "texture": "stone"
+  },
+  "coal_ore": {
+    "u_min": 0.046875,
+    "v_min": 0.0,
+    "u_max": 0.0625,
+    "v_max": 0.015625,
+    "tile_x": 3,
+    "tile_y": 0,
+    "texture": "coal_ore"
+  },
+  "iron_ore": {
+    "u_min": 0.015625,
+    "v_min": 0.03125,
+    "u_max": 0.03125,
+    "v_max": 0.046875,
+    "tile_x": 1,
+    "tile_y": 2,
+    "texture": "iron_ore"
+  },
+  "gold_ore": {
+    "u_min": 0.046875,
+    "v_min": 0.015625,
+    "u_max": 0.0625,
+    "v_max": 0.03125,
+    "tile_x": 3,
+    "tile_y": 1,
+    "texture": "gold_ore"
+  },
+  "diamond_ore": {
+    "u_min": 0.078125,
+    "v_min": 0.0,
+    "u_max": 0.09375,
+    "v_max": 0.015625,
+    "tile_x": 5,
+    "tile_y": 0,
+    "texture": "diamond_ore"
+  },
+  "redstone_ore": {
+    "u_min": 0.03125,
+    "v_min": 0.046875,
+    "u_max": 0.046875,
+    "v_max": 0.0625,
+    "tile_x": 2,
+    "tile_y": 3,
+    "texture": "redstone_ore"
+  },
+  "water": {
+    "u_min": 0.078125,
+    "v_min": 0.0625,
+    "u_max": 0.09375,
+    "v_max": 0.078125,
+    "tile_x": 5,
+    "tile_y": 4,
+    "texture": "water_still_grey_normal"
+  },
+  "lava": {
+    "u_min": 0.03125,
+    "v_min": 0.03125,
+    "u_max": 0.046875,
+    "v_max": 0.046875,
+    "tile_x": 2,
+    "tile_y": 2,
+    "texture": "lava_still"
+  },
+  "bedrock": {
+    "u_min": 0.0,
+    "v_min": 0.0,
+    "u_max": 0.015625,
+    "v_max": 0.015625,
+    "tile_x": 0,
+    "tile_y": 0,
+    "texture": "bedrock"
+  },
+  "glass": {
+    "u_min": 0.015625,
+    "v_min": 0.015625,
+    "u_max": 0.03125,
+    "v_max": 0.03125,
+    "tile_x": 1,
+    "tile_y": 1,
+    "texture": "glass"
+  },
+  "snow": {
+    "u_min": 0.0,
+    "v_min": 0.0625,
+    "u_max": 0.015625,
+    "v_max": 0.078125,
+    "tile_x": 0,
+    "tile_y": 4,
+    "texture": "snow"
+  },
+  "ice": {
+    "u_min": 0.0,
+    "v_min": 0.03125,
+    "u_max": 0.015625,
+    "v_max": 0.046875,
+    "tile_x": 0,
+    "tile_y": 2,
+    "texture": "ice"
+  },
+  "obsidian": {
+    "u_min": 0.015625,
+    "v_min": 0.046875,
+    "u_max": 0.03125,
+    "v_max": 0.0625,
+    "tile_x": 1,
+    "tile_y": 3,
+    "texture": "obsidian"
+  },
+  "glowstone": {
+    "u_min": 0.03125,
+    "v_min": 0.015625,
+    "u_max": 0.046875,
+    "v_max": 0.03125,
+    "tile_x": 2,
+    "tile_y": 1,
+    "texture": "glowstone"
+  },
+  "sandstone": {
+    "u_min": 0.078125,
+    "v_min": 0.046875,
+    "u_max": 0.09375,
+    "v_max": 0.0625,
+    "tile_x": 5,
+    "tile_y": 3,
+    "texture": "sandstone_normal"
+  },
+  "stone_bricks": {
+    "u_min": 0.03125,
+    "v_min": 0.0625,
+    "u_max": 0.046875,
+    "v_max": 0.078125,
+    "tile_x": 2,
+    "tile_y": 4,
+    "texture": "stonebrick"
+  },
+  "mossy_bricks": {
+    "u_min": 0.046875,
+    "v_min": 0.0625,
+    "u_max": 0.0625,
+    "v_max": 0.078125,
+    "tile_x": 3,
+    "tile_y": 4,
+    "texture": "stonebrick_mossy"
+  },
+  "tnt": {
+    "u_min": 0.0625,
+    "v_min": 0.0625,
+    "u_max": 0.078125,
+    "v_max": 0.078125,
+    "tile_x": 4,
+    "tile_y": 4,
+    "texture": "tnt_side"
+  },
+  "melon": {
+    "u_min": 0.078125,
+    "v_min": 0.03125,
+    "u_max": 0.09375,
+    "v_max": 0.046875,
+    "tile_x": 5,
+    "tile_y": 2,
+    "texture": "melon_side"
+  },
+  "cactus": {
+    "u_min": 0.015625,
+    "v_min": 0.0,
+    "u_max": 0.03125,
+    "v_max": 0.015625,
+    "tile_x": 1,
+    "tile_y": 0,
+    "texture": "cactus_flower"
+  },
+  "chest": {
+    "u_min": 0.03125,
+    "v_min": 0.0,
+    "u_max": 0.046875,
+    "v_max": 0.015625,
+    "tile_x": 2,
+    "tile_y": 0,
+    "texture": "chest_front"
+  },
+  "farmland": {
+    "u_min": 0.0,
+    "v_min": 0.015625,
+    "u_max": 0.015625,
+    "v_max": 0.03125,
+    "tile_x": 0,
+    "tile_y": 1,
+    "texture": "dirt"
+  },
+  "dark_stone": {
+    "u_min": 0.046875,
+    "v_min": 0.046875,
+    "u_max": 0.0625,
+    "v_max": 0.0625,
+    "tile_x": 3,
+    "tile_y": 3,
+    "texture": "reinforced_deepslate_top"
+  },
+  "hellstone": {
+    "u_min": 0.0,
+    "v_min": 0.046875,
+    "u_max": 0.015625,
+    "v_max": 0.0625,
+    "tile_x": 0,
+    "tile_y": 3,
+    "texture": "netherrack"
+  },
+  "mud": {
+    "u_min": 0.0,
+    "v_min": 0.015625,
+    "u_max": 0.015625,
+    "v_max": 0.03125,
+    "tile_x": 0,
+    "tile_y": 1,
+    "texture": "dirt"
+  },
+  "bed": {
+    "u_min": 0.09375,
+    "v_min": 0.0625,
+    "u_max": 0.109375,
+    "v_max": 0.078125,
+    "tile_x": 6,
+    "tile_y": 4,
+    "texture": "shulker_top_red"
+  },
+  "fence": {
+    "u_min": 0.09375,
+    "v_min": 0.125,
+    "u_max": 0.109375,
+    "v_max": 0.140625,
+    "tile_x": 6,
+    "tile_y": 8,
+    "texture": "bamboo_fence"
+  },
+  "ladder": {
+    "u_min": 0.109375,
+    "v_min": 0.0625,
+    "u_max": 0.125,
+    "v_max": 0.078125,
+    "tile_x": 7,
+    "tile_y": 4,
+    "texture": "ladder"
+  },
+  "lamp": {
+    "u_min": 0.109375,
+    "v_min": 0.0,
+    "u_max": 0.125,
+    "v_max": 0.015625,
+    "tile_x": 7,
+    "tile_y": 0,
+    "texture": "redstone_lamp_off"
+  },
+  "lamp_lit": {
+    "u_min": 0.109375,
+    "v_min": 0.0625,
+    "u_max": 0.125,
+    "v_max": 0.078125,
+    "tile_x": 7,
+    "tile_y": 4,
+    "texture": "redstone_lamp_on"
+  },
+  "lever": {
+    "u_min": 0.125,
+    "v_min": 0.0625,
+    "u_max": 0.140625,
+    "v_max": 0.078125,
+    "tile_x": 8,
+    "tile_y": 4,
+    "texture": "lever"
+  },
+  "piston_e": {
+    "u_min": 0.125,
+    "v_min": 0.09375,
+    "u_max": 0.140625,
+    "v_max": 0.109375,
+    "tile_x": 8,
+    "tile_y": 6,
+    "texture": "piston_side"
+  },
+  "piston_s": {
+    "u_min": 0.140625,
+    "v_min": 0.09375,
+    "u_max": 0.15625,
+    "v_max": 0.109375,
+    "tile_x": 9,
+    "tile_y": 6,
+    "texture": "piston_side"
+  },
+  "piston_w": {
+    "u_min": 0.125,
+    "v_min": 0.125,
+    "u_max": 0.140625,
+    "v_max": 0.140625,
+    "tile_x": 8,
+    "tile_y": 8,
+    "texture": "piston_side"
+  },
+  "piston_out": {
+    "u_min": 0.125,
+    "v_min": 0.140625,
+    "u_max": 0.140625,
+    "v_max": 0.15625,
+    "tile_x": 8,
+    "tile_y": 9,
+    "texture": "piston_inner"
+  },
+  "piston_e_out": {
+    "u_min": 0.140625,
+    "v_min": 0.125,
+    "u_max": 0.15625,
+    "v_max": 0.140625,
+    "tile_x": 9,
+    "tile_y": 8,
+    "texture": "piston_bottom"
+  },
+  "piston_s_out": {
+    "u_min": 0.15625,
+    "v_min": 0.125,
+    "u_max": 0.171875,
+    "v_max": 0.140625,
+    "tile_x": 10,
+    "tile_y": 8,
+    "texture": "piston_bottom"
+  },
+  "piston_w_out": {
+    "u_min": 0.171875,
+    "v_min": 0.125,
+    "u_max": 0.1875,
+    "v_max": 0.140625,
+    "tile_x": 11,
+    "tile_y": 8,
+    "texture": "piston_bottom"
+  },
+  "planks": {
+    "u_min": 0.171875,
+    "v_min": 0.0625,
+    "u_max": 0.1875,
+    "v_max": 0.078125,
+    "tile_x": 11,
+    "tile_y": 4,
+    "texture": "bamboo_planks"
+  },
+  "plate": {
+    "u_min": 0.1875,
+    "v_min": 0.0625,
+    "u_max": 0.203125,
+    "v_max": 0.078125,
+    "tile_x": 12,
+    "tile_y": 4,
+    "texture": null
+  },
+  "portal": {
+    "u_min": 0.203125,
+    "v_min": 0.0625,
+    "u_max": 0.21875,
+    "v_max": 0.078125,
+    "tile_x": 13,
+    "tile_y": 4,
+    "texture": null
+  },
+  "rail": {
+    "u_min": 0.21875,
+    "v_min": 0.0625,
+    "u_max": 0.234375,
+    "v_max": 0.078125,
+    "tile_x": 14,
+    "tile_y": 4,
+    "texture": null
+  },
+  "reeds": {
+    "u_min": 0.234375,
+    "v_min": 0.0625,
+    "u_max": 0.25,
+    "v_max": 0.078125,
+    "tile_x": 15,
+    "tile_y": 4,
+    "texture": null
+  },
+  "slab": {
+    "u_min": 0.25,
+    "v_min": 0.0625,
+    "u_max": 0.265625,
+    "v_max": 0.078125,
+    "tile_x": 16,
+    "tile_y": 4,
+    "texture": null
+  },
+  "soul_sand": {
+    "u_min": 0.265625,
+    "v_min": 0.0625,
+    "u_max": 0.28125,
+    "v_max": 0.078125,
+    "tile_x": 17,
+    "tile_y": 4,
+    "texture": null
+  },
+  "spruce_leaves": {
+    "u_min": 0.28125,
+    "v_min": 0.0625,
+    "u_max": 0.296875,
+    "v_max": 0.078125,
+    "tile_x": 18,
+    "tile_y": 4,
+    "texture": null
+  },
+  "spruce_log": {
+    "u_min": 0.296875,
+    "v_min": 0.0625,
+    "u_max": 0.3125,
+    "v_max": 0.078125,
+    "tile_x": 19,
+    "tile_y": 4,
+    "texture": null
+  },
+  "wire": {
+    "u_min": 0.3125,
+    "v_min": 0.0625,
+    "u_max": 0.328125,
+    "v_max": 0.078125,
+    "tile_x": 20,
+    "tile_y": 4,
+    "texture": null
+  }
+}
