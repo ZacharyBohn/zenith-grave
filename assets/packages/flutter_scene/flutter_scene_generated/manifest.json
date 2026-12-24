@@ -1,0 +1,62 @@
+{
+  "schema": 3,
+  "package": "flutter_scene",
+  "entries": [
+    {
+      "family": "material",
+      "id": "physical",
+      "file": "metal_desktop/material.physical.cefc2cc5.index.json",
+      "stamp": "5dac3ef55909b674",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "physical",
+      "file": "opengl_es/material.physical.0b17d09a.index.json",
+      "stamp": "773d370f7e99fe6a",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "physical#shaderbundle",
+      "file": "metal_desktop/material.physical.cefc2cc5.shaderbundle",
+      "stamp": "5dac3ef55909b674",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "physical#shaderbundle",
+      "file": "opengl_es/material.physical.0b17d09a.shaderbundle",
+      "stamp": "773d370f7e99fe6a",
+      "target": "openglEs"
+    },
+    {
+      "family": "material",
+      "id": "physical#sidecar",
+      "file": "metal_desktop/material.physical.cefc2cc5.fmat.json",
+      "stamp": "5dac3ef55909b674",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "material",
+      "id": "physical#sidecar",
+      "file": "opengl_es/material.physical.0b17d09a.fmat.json",
+      "stamp": "773d370f7e99fe6a",
+      "target": "openglEs"
+    },
+    {
+      "family": "shaderBundle",
+      "id": "base",
+      "file": "metal_desktop/shaderbundle.base.9361ab15.shaderbundle",
+      "stamp": "529cdb8d30578e52",
+      "target": "metalDesktop"
+    },
+    {
+      "family": "shaderBundle",
+      "id": "base",
+      "file": "opengl_es/shaderbundle.base.7ba0b193.shaderbundle",
+      "stamp": "f6f4004149834564",
+      "target": "openglEs"
+    }
+  ]
+}
